@@ -1,0 +1,15 @@
+img {
+    border: 3px solid brown;    
+    padding: 6px;              
+    margin: 10px 0;            
+}
+
+h2 {
+    border-bottom: 2px solid brown;   
+}
+
+
+td {
+    border: 1px solid brown;   
+    padding: 8px 15px;
+}
